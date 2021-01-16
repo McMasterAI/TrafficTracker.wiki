@@ -74,9 +74,9 @@ PyEnv was originally designed for MacOS by using homebrew ([link](https://brew.s
 
     is mainly what you'll use to install new versions of Python.
 
-    For the purposes of this wiki, we'll use version 3.6.12. The command we will run to install this version of Python is
+    For the purposes of this wiki, we'll use version 3.6.1. The command we will run to install this version of Python is
 
-        pyenv install 3.6.12
+        pyenv install 3.6.1
 
     Once this completes, check the versions that are installed by PyEnv by using the command
 
@@ -84,9 +84,9 @@ PyEnv was originally designed for MacOS by using homebrew ([link](https://brew.s
 
     There may be multiple versions listed already. One version will be the system. This is the version that is the system default and may be preinstalled by the system. Any other versions are the versions that are installed by PyEnv. To choose the version that we want to use is as easy as running the command
 
-        pyenv global 3.6.12
+        pyenv global 3.6.1
 
-    for version 3.6.12. You can change the version number as needed. What this command does is it sets the global Python version to 3.6.12. If you wish to set the python version for a specific directory, you can replace the ```global``` keyword with ```local```. You can check if it was successful by using the command ```python --version``` and checking if it is correct. If it isn't what you expect, then run the following command and check if the output matches.
+    for version 3.6.1. You can change the version number as needed. What this command does is it sets the global Python version to 3.6.1. If you wish to set the python version for a specific directory, you can replace the ```global``` keyword with ```local```. You can check if it was successful by using the command ```python --version``` and checking if it is correct. If it isn't what you expect, then run the following command and check if the output matches.
 
         % which python
         /Users/[username]/.pyenv/shims/python
