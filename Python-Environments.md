@@ -6,7 +6,7 @@ A virtual environment is essentially a separate installation of python that can 
 1. Install ```venv```.\
 There are several ways that you can accomplish this step. The easiest way is to run the command
 
-        python3 -m pip install --user virtualenv
+        python -m pip install --user virtualenv
 
     Change the Python version according to which version of python you are using or how your system is set up.
 
@@ -18,7 +18,7 @@ If you are familiar with the command line then this should be relatively simple.
 3. Create the Virtual Environment.\
 Creating the virtual environment can also be done with a simple command. 
 
-        python3 -m venv [virtual environment name]
+        python -m venv [virtual environment name]
 
     This will create a virtual environment with the designated name at the current directory. **Best Practice:** the most common way to name your virtual environments is ```venv``` or ```env```. It does not matter which you choose, but these names are the most common and will likely be picked up by your IDE which can automatically use the virtualenv as the Python interpreter when you are developing code.
 
